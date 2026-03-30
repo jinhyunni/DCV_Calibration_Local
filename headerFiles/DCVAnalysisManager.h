@@ -22,6 +22,7 @@ std::map<std::string, int> RunIndex = {
   {"92", 11},
   {"92b", 12},
   {"93", 13},
+  {"93b", 14},
 };
 
 int ReturnRunIndex(string input) {
@@ -167,6 +168,16 @@ vector<vector<DCVAnalysis*>> ParForCal=
 	},
 
   //! Run93
+  {
+		new DCVAnalysis(new DCVFitParameter(30, 90, 40, 90, 0.7, 7.0, 0.30, 3.00, {false, 0.25, 0.30}, {false, 6.00, 4.00}, 0.25, 4.00), new DCVCut(true, {"Time", 21.0, 27.0}, {"IADP", 0.0, 20.0})),	//Period00 
+		//new DCVAnalysis(new DCVFitParameter(30, 90, 40, 90, 0.7, 7.0, 0.30, 3.00, {false, 0.25, 0.30}, {false, 6.00, 4.00}, 0.25, 4.00), new DCVCut(true, {"Time", 22.0, 28.0}, {"IADP", 0.0, 20.0})),	//Period00 
+		new DCVAnalysis(new DCVFitParameter(30, 90, 40, 90, 0.7, 7.0, 0.30, 3.00, {false, 0.25, 0.30}, {false, 6.00, 4.00}, 0.25, 4.00), new DCVCut(true, {"Time", 21.0, 27.0}, {"IADP", 0.0, 20.0})),	//Period01 
+		new DCVAnalysis(new DCVFitParameter(30, 90, 40, 90, 0.7, 7.0, 0.30, 3.00, {false, 0.25, 0.30}, {false, 6.00, 4.00}, 0.25, 4.00), new DCVCut(true, {"Time", 21.0, 27.0}, {"IADP", 0.0, 20.0})),	//Period02 
+		new DCVAnalysis(new DCVFitParameter(30, 90, 40, 90, 0.7, 7.0, 0.30, 3.00, {false, 0.25, 0.30}, {false, 6.00, 4.00}, 0.25, 4.00), new DCVCut(true, {"Time", 21.0, 27.0}, {"IADP", 0.0, 20.0})),	//Period03 
+		new DCVAnalysis(new DCVFitParameter(30, 90, 40, 90, 0.7, 7.0, 0.30, 3.00, {false, 0.25, 0.30}, {false, 6.00, 4.00}, 0.25, 4.00), new DCVCut(true, {"Time", 21.0, 27.0}, {"IADP", 0.0, 20.0})),	//Period04 
+  },
+
+  //! Run93b
   {
 		new DCVAnalysis(new DCVFitParameter(30, 90, 40, 90, 0.7, 7.0, 0.30, 3.00, {false, 0.25, 0.30}, {false, 6.00, 4.00}, 0.25, 4.00), new DCVCut(true, {"Time", 21.0, 27.0}, {"IADP", 0.0, 20.0})),	//Period00 
 		//new DCVAnalysis(new DCVFitParameter(30, 90, 40, 90, 0.7, 7.0, 0.30, 3.00, {false, 0.25, 0.30}, {false, 6.00, 4.00}, 0.25, 4.00), new DCVCut(true, {"Time", 22.0, 28.0}, {"IADP", 0.0, 20.0})),	//Period00 
